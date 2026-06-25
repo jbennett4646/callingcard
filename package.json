@@ -1,0 +1,13 @@
+{
+  "name": "calling-card",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Anti-LinkedIn single-page profile builder. Pick your trade's template; the fields and look adapt.",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
