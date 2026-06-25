@@ -1,2 +1,0 @@
-# Public card pages: serve the viewer for /u/<slug> while keeping the URL (200 = rewrite).
-/u/*  /viewer.html  200
