@@ -1,0 +1,17 @@
+# Portable Node runtime (machine-specific, ~60MB) — download per machine
+.toolchain/
+
+# Runtime data: published cards + secret edit tokens (do NOT commit)
+data/
+
+# Dependencies (none yet, but standard)
+node_modules/
+
+# Logs / OS cruft
+*.log
+.DS_Store
+Thumbs.db
+
+# Throwaway verification screenshots / test harnesses
+_*.png
+public/_*.html
